@@ -5,7 +5,7 @@
 ![image:1342815](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposecloudcrm&DownloadId=1342815)
 * Use the window to create your own workflow.  
 ![image:1342817](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposecloudcrm&DownloadId=1342817)
-* If you want to use "Aspose Cloud AutoMerge" functionality Go to Add Step - > *Aspose Cloud AutoMerge   
+* If you want to use "Aspose Cloud AutoMerge" functionality Go to Add Step - > Aspose Cloud AutoMerge   
 ![image:1342820](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposecloudcrm&DownloadId=1342820)
 * Here you will see all available options to use with Aspose AutoMerge.
 
